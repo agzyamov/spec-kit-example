@@ -7,8 +7,10 @@
         "speckit.implement": true
     },
     "chat.tools.terminal.autoApprove": {
-        ".specify/scripts/bash/": true,
-        ".specify/scripts/powershell/": true
+        "/^bash \\.specify/scripts/bash/update-agent-context\\.sh copilot$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
     }
 }
 
